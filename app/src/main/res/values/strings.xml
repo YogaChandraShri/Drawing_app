@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">23ucs102</string>
+    <string-array name="Shape">
+        <item>Rectangle</item>
+        <item>Oval</item>
+        <item>Square</item>
+        <item>Circle</item>
+    </string-array>
+    <string-array name="Color">
+        <item>RED</item>
+        <item>BLUE</item>
+        <item>YELLOW</item>
+        <item>GREEN</item>
+    </string-array>
+</resources>
